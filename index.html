@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="تطبيق ويب مجاني لتعلّم اللغة الكورية من الصفر إلى الإتقان بالعربية: ٩٠ درسًا في ٦ مستويات، شرح مفصّل، نطق صوتي، مراجعة يومية بالتكرار المتباعد، واختبارات إتقان.">
+<meta name="theme-color" content="#0047a0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الكورية">
+<meta property="og:type" content="website">
+<meta property="og:title" content="الكورية من الصفر إلى الإتقان">
+<meta property="og:description" content="٩٠ درسًا · ٦ مستويات · مراجعة يومية · شرح بالعربي">
+<meta property="og:image" content="assets/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>الكورية من الصفر للإتقان</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;800&family=IBM+Plex+Sans+Arabic:wght@400;600&family=Noto+Sans+KR:wght@400;700&family=Gowun+Batang:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+<header class="top">
+<a class="brand" href="#"><i lang="ko">한</i>الكورية من الصفر</a>
+<nav class="nav">
+<a href="#" data-r="home">الرئيسية</a>
+<a href="#" data-r="day" id="navDay">درسي</a>
+<a href="#hangul" data-r="hangul">الحروف</a>
+<a href="#review" data-r="review">المراجعة</a>
+</nav>
+</header>
+<main id="app"></main>
+<nav class="tabs">
+<a href="#" data-r="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</a>
+<a href="#" data-r="day" id="tabDay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h14"/></svg>درسي</a>
+<a href="#hangul" data-r="hangul"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 5h10v14"/><path d="M19 5v14"/></svg>الحروف</a>
+<a href="#review" data-r="review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="7" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>المراجعة</a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/content.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
